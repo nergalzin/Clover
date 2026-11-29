@@ -14,6 +14,18 @@ How to use:
 
 ## [Unreleased]
 
+### Removed
+- Import from a Google Sheet (it contacted Google and used the original app's
+  template). Importing a CSV file is unchanged.
+- Leftovers from the original app's store version: the premium page and its
+  popups, the store-rating prompt and the "suggest an icon" form (it said
+  "feedback shared" but sent nothing; feedback goes to the GitHub issues).
+- Unused dependencies (`in_app_purchase`, `in_app_review`, `shimmer`,
+  `simple_animations`, `transparent_image`, `animated_fractionally_sized_box`,
+  `flutter_launcher_icons`), the unused Android/iOS/Web/Windows project
+  folders, the original app's promotional images and 62 MB of demo GIFs from a
+  bundled package. The app behaves the same; the repository is smaller.
+
 ## [0.1.0] - 2026-11-25
 
 First release of Clover, a new app built on [Cashew](https://github.com/jameskokoska/Cashew)

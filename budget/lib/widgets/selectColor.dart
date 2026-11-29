@@ -3,7 +3,6 @@ import 'dart:math';
 import 'package:budget/colors.dart';
 import 'package:budget/functions.dart';
 import 'package:budget/pages/addTransactionPage.dart';
-import 'package:budget/pages/premiumPage.dart';
 import 'package:budget/struct/settings.dart';
 import 'package:budget/widgets/button.dart';
 import 'package:budget/widgets/colorPicker.dart';
@@ -486,8 +485,8 @@ class _ColorIconCustomState extends State<ColorIconCustom> {
     );
     return Tooltip(
       message: "custom-color".tr(),
-      child: LockedFeature(
-        actionAfter: () async {
+      child: _TapToOpen(
+        onTap: () async {
           await openBottomSheet(context, colorPickerPopup);
         },
         child: Container(
@@ -655,5 +654,22 @@ class ColorCodeFormatter extends TextInputFormatter {
     }
 
     return cleanedInput;
+  }
+}
+
+/// Makes its child non-interactive and opens something when tapped.
+class _TapToOpen extends StatelessWidget {
+  const _TapToOpen({required this.child, required this.onTap});
+  final Widget child;
+  final VoidCallback onTap;
+
+  @override
+  Widget build(BuildContext context) {
+    return Tappable(
+      onTap: onTap,
+      borderRadius: 20,
+      color: Colors.transparent,
+      child: IgnorePointer(child: child),
+    );
   }
 }
