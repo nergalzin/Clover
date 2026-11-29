@@ -14,6 +14,8 @@ How to use:
 
 ## [Unreleased]
 
+## [0.1.1] - 2026-11-29
+
 ### Changed
 - The help button on the CSV import screen opens the new "Importing a CSV"
   section of the README instead of the original app's website.
@@ -43,5 +45,6 @@ First release of Clover, a new app built on [Cashew](https://github.com/jameskok
 - Everything else (budgets, transactions, goals, subscriptions, loans,
   graphs, CSV import, themes, translations) comes from Cashew.
 
-[Unreleased]: https://github.com/nergalzin/clover/compare/v0.1.0...HEAD
+[Unreleased]: https://github.com/nergalzin/clover/compare/v0.1.1...HEAD
+[0.1.1]: https://github.com/nergalzin/clover/compare/v0.1.0...v0.1.1
 [0.1.0]: https://github.com/nergalzin/clover/releases/tag/v0.1.0
