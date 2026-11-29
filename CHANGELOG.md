@@ -14,6 +14,10 @@ How to use:
 
 ## [Unreleased]
 
+### Changed
+- The help button on the CSV import screen opens the new "Importing a CSV"
+  section of the README instead of the original app's website.
+
 ### Removed
 - Import from a Google Sheet (it contacted Google and used the original app's
   template). Importing a CSV file is unchanged.

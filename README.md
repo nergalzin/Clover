@@ -183,6 +183,25 @@ amount in the app with dots, for example before sharing your screen. Press it ag
   <img alt="Home screen with all amounts hidden by privacy mode" src="docs/screenshots/privacy-mode.png" width="860">
 </p>
 
+## Importing a CSV
+
+Settings → Import and Export → Import CSV File opens a `.csv` file and shows a screen to assign its
+columns. Columns are matched by header name (case does not matter); anything
+that is not matched can be picked by hand. Use the **Template** button next to
+the option to save a sample file.
+
+| Column | Required | Accepted headers |
+|---|---|---|
+| Date | yes | `date`, `date created`, `FormattedDate` |
+| Amount | yes | `amount` (negative = expense, positive = income) |
+| Category | yes | `category`, `category name` |
+| Account | yes (can be the current account) | `account`, `wallet`, `account name` |
+| Title | no | `title`, `name` |
+| Note | no | `note` |
+
+If the dates are in an unusual format, the screen asks you to type the format.
+Importing is local: the file is read from your disk and nothing is uploaded.
+
 ## Privacy
 
 - Your financial data is stored **only on your computer** (see the paths
