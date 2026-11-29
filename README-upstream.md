@@ -3,7 +3,7 @@
 
 <div align="center">
   <a href="https://cashewapp.web.app/">
-    <img alt="Icon" src="promotional/icons/icon.png" width="150px" >
+    <img alt="Icon" src="https://raw.githubusercontent.com/jameskokoska/Cashew/main/promotional/icons/icon.png" width="150px" >
   </a>
 </div>
 
@@ -12,16 +12,16 @@
 
 <div align="center">
   <a href="https://apps.apple.com/us/app/cashew-expense-budget-tracker/id6463662930">
-    <img alt="iOS App Store Badge" src="promotional/store-banners/app-store-badge.png" height="60px">
+    <img alt="iOS App Store Badge" src="https://raw.githubusercontent.com/jameskokoska/Cashew/main/promotional/store-banners/app-store-badge.png" height="60px">
   </a>
   <a href="https://play.google.com/store/apps/details?id=com.budget.tracker_app">
-    <img alt="Google Play Badge" src="promotional/store-banners/google-play-badge.png" height="60px">
+    <img alt="Google Play Badge" src="https://raw.githubusercontent.com/jameskokoska/Cashew/main/promotional/store-banners/google-play-badge.png" height="60px">
   </a>
   <a href="https://github.com/jameskokoska/Cashew/releases/">
-    <img alt="GitHub Badge" src="promotional/store-banners/github-badge.png" height="60px">
+    <img alt="GitHub Badge" src="https://raw.githubusercontent.com/jameskokoska/Cashew/main/promotional/store-banners/github-badge.png" height="60px">
   </a>
   <a href="https://budget-track.web.app/">
-    <img alt="PWA Badge" src="promotional/store-banners/pwa-badge.png" height="60px">
+    <img alt="PWA Badge" src="https://raw.githubusercontent.com/jameskokoska/Cashew/main/promotional/store-banners/pwa-badge.png" height="60px">
   </a>
 </div>
 
@@ -35,7 +35,7 @@
 
 <a href="https://cashewapp.web.app/">
   <div align="center">
-    <img width="95%" src="promotional/GitHub/SocialPreviewGitHub.png" alt="Promo banner">
+    <img width="95%" src="https://raw.githubusercontent.com/jameskokoska/Cashew/main/promotional/GitHub/SocialPreviewGitHub.png" alt="Promo banner">
   </div>
 </a>
 
@@ -49,7 +49,7 @@ Cashew is a full-fledged, feature-rich application designed to empower users in 
 
 <a href="https://www.youtube.com/watch?v=Oar9pkc7BSc&t=235s">
   <div align="center">
-    <img width="80%" src="promotional/youtube-promo/thumbnail-oss.png" alt="Review Video">
+    <img width="80%" src="https://raw.githubusercontent.com/jameskokoska/Cashew/main/promotional/youtube-promo/thumbnail-oss.png" alt="Review Video">
   </div>
 </a>
 <p align="center">
@@ -60,7 +60,7 @@ Cashew is a full-fledged, feature-rich application designed to empower users in 
 
 <a href="https://www.youtube.com/watch?v=NYZd7IKn1oY&t=536s">
   <div align="center">
-    <img width="80%" src="promotional/youtube-promo/thumbnail-year-best.png" alt="Review Video">
+    <img width="80%" src="https://raw.githubusercontent.com/jameskokoska/Cashew/main/promotional/youtube-promo/thumbnail-year-best.png" alt="Review Video">
   </div>
 </a>
 <p align="center">
@@ -71,7 +71,7 @@ Cashew is a full-fledged, feature-rich application designed to empower users in 
 
 <a href="https://www.youtube.com/watch?v=2MwWmqcn--s&t=261s">
   <div align="center">
-    <img width="80%" src="promotional/youtube-promo/thumbnail.png" alt="Review Video">
+    <img width="80%" src="https://raw.githubusercontent.com/jameskokoska/Cashew/main/promotional/youtube-promo/thumbnail.png" alt="Review Video">
   </div>
 </a>
 <p align="center">
@@ -81,7 +81,7 @@ Cashew is a full-fledged, feature-rich application designed to empower users in 
 <br>
 
 <div align="center">
-  <img width="80%" src="promotional/play-store-feature/play-store-feature.png" alt="Play Store Feature">
+  <img width="80%" src="https://raw.githubusercontent.com/jameskokoska/Cashew/main/promotional/play-store-feature/play-store-feature.png" alt="Play Store Feature">
 </div>
 <p align="center">
   Cashew was featured on <a href="https://play.google.com/store/apps/editorial?id=mc_apps_new_on_play_fcp">Google Play's Editorial 'New Apps We Love'</a> (November 2023)!
@@ -91,7 +91,7 @@ Cashew is a full-fledged, feature-rich application designed to empower users in 
 
 <a href="https://github.com/nyas1/Material-You-app-list?tab=readme-ov-file#-economy:~:text=MDY%20Celenganku-,MDY%20Cashew,-MDY%20Allowance%20FOSS">
   <div align="center">
-    <img width="80%" src="promotional/material-apps-feature/material-apps-feature.png" alt="Material Apps List Feature">
+    <img width="80%" src="https://raw.githubusercontent.com/jameskokoska/Cashew/main/promotional/material-apps-feature/material-apps-feature.png" alt="Material Apps List Feature">
   </div>
 </a>
 <p align="center">
