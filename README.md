@@ -1,7 +1,7 @@
 <h1 align="center"><b>Clover</b></h1>
 
 <div align="center">
-  <img alt="Clover icon" src="promotional/icons/clover.png" width="150px">
+  <img alt="Clover icon" src="budget/linux/packaging/icons/256.png" width="150px">
 </div>
 
 <p align="center">
